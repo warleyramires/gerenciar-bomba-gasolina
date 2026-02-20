@@ -52,7 +52,7 @@ public class TipoDeCombustivelService {
 
     public TipoDeCombustivel update(TipoDeCombustivel tipoDeCombustivel, Long id){
         if(id == null){
-            throw new IllegalArgumentException("O ida do tipo de combustivel não pode ser vazio.");
+            throw new IllegalArgumentException("O id do tipo de combustivel não pode ser vazio.");
         }
         Optional<TipoDeCombustivel> combustivelExiste = tipoDeCombustivelRepository.findById(id);
 

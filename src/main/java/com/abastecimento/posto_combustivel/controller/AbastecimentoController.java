@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("api/abastecimento")
+@RequestMapping("/api/abastecimento")
 public class AbastecimentoController {
 
     private final AbastecimentoService abastacimentoService;
@@ -20,7 +20,7 @@ public class AbastecimentoController {
     @PostMapping
     public ResponseEntity<Void> abastecer(@RequestParam("idBomba") Long idBomba, @RequestParam("quantidadeEmLitros") Double quantidade){
         abastacimentoService.abastecer(idBomba, quantidade);
-        return ResponseEntity.ok().build();
+        return ResponseEntity.status(201).build();
     }
 
     @GetMapping

@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("/bombas-de-combustivel")
+@RequestMapping("/api/bombas-de-combustivel")
 public class BombaDeCombustivelController {
 
     private final BombaDeCombustivelService bombaDeCombustivelService;

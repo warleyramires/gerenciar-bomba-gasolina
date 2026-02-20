@@ -21,7 +21,7 @@ public class BombaDeCombustivelService {
     public BombaDeCombustivel create(BombaDeCombustivel bombaDeCombustivel){
         if(bombaDeCombustivel.getNome() == null || bombaDeCombustivel.getNome().isBlank()){
             throw new IllegalArgumentException("O nome da bomba de combustivel não pode ser vazio");
-        }else if(bombaDeCombustivel.getTipoDeCombustivel().getId() == null){
+        }else if(bombaDeCombustivel.getTipoDeCombustivel() == null || bombaDeCombustivel.getTipoDeCombustivel().getId() == null){
             throw new IllegalArgumentException("O tipo de combustivel da bomba de combustivel não pode ser vazio.");
         }
 

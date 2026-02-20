@@ -2,7 +2,6 @@ package com.abastecimento.posto_combustivel.controller;
 
 import com.abastecimento.posto_combustivel.infrastructure.entities.TipoDeCombustivel;
 import com.abastecimento.posto_combustivel.service.TipoDeCombustivelService;
-import org.apache.coyote.Response;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -10,7 +9,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
-@RequestMapping("api/tipo-de-combustivel")
+@RequestMapping("/api/tipo-de-combustivel")
 public class TipoDeCombustivelController {
 
     private TipoDeCombustivelService tipoDeCombustivelService;

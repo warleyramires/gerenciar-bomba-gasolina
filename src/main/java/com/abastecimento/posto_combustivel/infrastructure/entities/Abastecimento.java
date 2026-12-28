@@ -19,7 +19,7 @@ public class Abastecimento {
     @Column(name = "id_abastecimento")
     private Long id;
 
-    @OneToOne
+    @ManyToOne
     @JoinColumn(name= "id_bomba", nullable = false)
     private BombaDeCombustivel bombaDeCombustivel;
 
